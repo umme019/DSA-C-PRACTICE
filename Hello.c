@@ -5,10 +5,10 @@ int main() {
   printf("enter a number: ");
   scanf("%d", &num);
 
-  if(num>0){
- printf("the number is positive");
+  if(num%5==0){
+ printf("the number is divisible by 5");
   }else{
-    printf("the number is negative");
+    printf("the number is not divisible by 5");
   }
 
   return 0;
