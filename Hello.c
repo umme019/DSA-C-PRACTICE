@@ -1,14 +1,16 @@
 # include<stdio.h>
 
 int main() {
- int num;
-  printf("enter a number: ");
-  scanf("%d", &num);
+ int num1, num2;
+  printf("enter two number: ");
+  scanf("%d %d", &num1,&num2);
 
-  if(num%2==0){
- printf("the number is even");
+  if(num1>num2){
+ printf("the number 1 is greater");
+  }else if (num2>num1){
+    printf("the number 2 is greater");
   }else{
-    printf("the number is odd");
+    printf("both numbers are equal");
   }
 
   return 0;
